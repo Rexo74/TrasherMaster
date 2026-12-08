@@ -1,0 +1,6 @@
+{
+  "name": "Sort or Rotten",
+  "description": "Fast-paced Swiss industrial waste-sorting arcade game for Grade 10 students featuring conveyor physics, contagion spills, power-ups, and 2-player sabotage mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
